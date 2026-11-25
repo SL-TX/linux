@@ -9,3 +9,5 @@ Linux rewrite on Zig
 Минимально рабочий вариант использование debootstrap для Debian
 
 Zig 17.1
+
+пока что только на gitverse
